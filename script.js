@@ -9,6 +9,7 @@ hamburger.addEventListener("click", () => {
 // Registering ScrollTrigger animation
 gsap.registerPlugin(ScrollTrigger);
 
+
 /* ===== HERO ANIMATION (Timeline) ===== */
 const heroTimeline = gsap.timeline();
 
